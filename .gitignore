@@ -1,0 +1,15 @@
+# Virtual environment (recreatable — never commit)
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated database (produced by running the notebook)
+database.csv
+
+# Task
+power_plants_task.pdf
